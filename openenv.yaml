@@ -1,0 +1,9 @@
+version: "1.0"
+name: "CustomerSupportTriage"
+description: "A real-world environment where an agent triages, routes, and resolves customer support tickets."
+entrypoint: "environment:SupportTriageEnv"
+author: "Participant"
+tags:
+  - "nlp"
+  - "triage"
+  - "customer-support"
